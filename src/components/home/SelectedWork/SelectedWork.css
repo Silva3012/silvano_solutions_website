@@ -27,11 +27,26 @@
   color: var(--color-accent-hover);
 }
 
-/* Two columns: the featured project spans both, the others sit side by side. */
+/* Three equal teasers in one row. When the featured project's screenshot is
+   in the hero (so not shown here), it sits in line with the others. */
 .selected-work-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--space-6);
+}
+
+.selected-work-grid .project-card-featured:not(.project-card-has-media) {
+  grid-column: auto;
+}
+
+@media (max-width: 1024px) {
+  .selected-work-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .selected-work-grid .project-card-featured:not(.project-card-has-media) {
+    grid-column: 1 / -1;
+  }
 }
 
 .selected-work-cta {

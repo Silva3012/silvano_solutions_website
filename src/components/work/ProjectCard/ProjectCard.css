@@ -33,18 +33,12 @@
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top left;
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-a.project-media:hover img {
-  transform: scale(1.02);
 }
 
 /* Featured card: spans the grid, screenshot beside the text on wide screens. */
 .project-card-featured {
   grid-column: 1 / -1;
 }
-
 @media (min-width: 900px) {
   .project-card-featured.project-card-has-media {
     display: grid;
@@ -67,7 +61,7 @@ a.project-media:hover img {
     box-shadow: var(--shadow-md);
   }
 
-  .project-card-featured .project-body {
+  .project-card-featured.project-card-has-media .project-body {
     justify-content: center;
     padding: var(--space-7) var(--space-6);
   }
@@ -98,7 +92,7 @@ a.project-media:hover img {
 
 .project-title {
   font-size: var(--text-2xl);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--color-text-heading);
   margin-bottom: 0.75rem;
   line-height: 1.3;
@@ -120,11 +114,9 @@ a.project-media:hover img {
 }
 
 .outcomes-label {
-  font-size: var(--text-xs);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--color-text-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-heading);
   margin-bottom: 0.75rem;
 }
 
@@ -176,7 +168,7 @@ a.project-media:hover img {
 }
 
 /* In the featured teaser the short summary and its link stay together. */
-.project-card-compact.project-card-featured .project-description {
+.project-card-compact.project-card-featured.project-card-has-media .project-description {
   flex: 0 0 auto;
 }
 
@@ -187,7 +179,7 @@ a.project-media:hover img {
 
 .project-card-honest-note {
   display: flex;
-  align-items: center;
+  align-items: flex-start; /* dot stays on the first line when the note wraps */
   gap: 0.5rem;
   padding-top: 1rem;
   border-top: 1px solid var(--border-subtle);
@@ -201,6 +193,10 @@ a.project-media:hover img {
   border-radius: 50%;
   background-color: var(--color-brand-light);
   flex-shrink: 0;
+  /* Centres the 6px dot on the first line: (line height - dot) / 2.
+     1lh follows the inherited line-height (13px x 1.6 ≈ 20.8px today); 7px is the fallback. */
+  margin-top: 7px;
+  margin-top: calc((1lh - 6px) / 2);
 }
 
 /* On the Work page the title is a serif h2; only the 600 serif weight is loaded. */
@@ -215,8 +211,3 @@ h2.project-title {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  a.project-media:hover img {
-    transform: none;
-  }
-}

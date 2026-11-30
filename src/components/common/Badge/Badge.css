@@ -1,26 +1,30 @@
-/* One neutral badge style. The label text ("Proof of concept", "Demonstration",
-   "Research project") carries the meaning, so the badges don't each need a hue;
-   that keeps the palette to slate + one blue accent + semantic states. */
+/* Project status ("Public beta", "Research project", "Demonstration").
+   Quiet text with a status dot: the site's one signature detail, shared with
+   the "In development" status in the languages band. One neutral style; the
+   label carries the meaning, so the badges don't each need a hue. */
 .badge {
   display: inline-flex;
   align-items: center;
-  font-weight: 600;
-  border-radius: var(--radius-full);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  background-color: var(--color-brand-surface);
+  gap: 0.5rem;
+  font-weight: 500;
   color: var(--color-brand-primary);
-  border: 1px solid var(--border-default);
+}
+
+.badge::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
 }
 
 .badge-sm {
-  padding: 0.15rem 0.55rem;
   font-size: var(--text-xs);
 }
 
 .badge-md {
-  padding: 0.25rem 0.75rem;
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
 }
 
 /* Variant classes are kept so components don't change; they share the base style. */

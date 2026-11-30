@@ -57,15 +57,16 @@
 
 .why-point-icon {
   display: flex;
+  align-items: center;
   flex-shrink: 0;
-  padding-top: 0.15rem;
+  height: calc(var(--text-lg) * 1.333); /* the title's first line, at any font size */
   color: var(--color-brand-primary);
 }
 
 .why-card-title {
   font-size: var(--text-lg);
-  font-weight: 700;
-  line-height: 1.35;
+  font-weight: 600;
+  line-height: 1.333;
   color: var(--color-text-heading);
 }
 

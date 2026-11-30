@@ -119,7 +119,7 @@
 
 .success-title {
   font-size: var(--text-2xl);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--color-text-heading);
   margin-bottom: 0.75rem;
 }

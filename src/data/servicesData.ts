@@ -3,7 +3,7 @@ import type { ServiceItem } from '../types';
 export const servicesData: ServiceItem[] = [
   {
     id: 'application-development',
-    title: 'Application Development',
+    title: 'Application development',
     shortDescription: 'Custom web and mobile applications designed around business processes, customers and goals.',
     detailedDescription: 'We design and develop bespoke software applications that fit your specific operational models. Rather than forcing your business into rigid off-the-shelf templates, we build targeted applications that streamline customer interactions and internal operations.',
     typicalProblems: [
@@ -20,8 +20,8 @@ export const servicesData: ServiceItem[] = [
   },
   {
     id: 'ai-solutions',
-    title: 'AI Solutions',
-    shortDescription: 'Practical AI implementations integrated into real business workflows — from intelligent automation to AI-powered applications.',
+    title: 'AI solutions',
+    shortDescription: 'Practical AI built into real business workflows, from reading documents to sorting and routing incoming requests.',
     detailedDescription: 'Practical AI is not about hype or buzzwords; it is about solving specific, time-consuming business bottlenecks. We implement AI and machine learning capabilities that plug directly into existing business processes to reduce manual overhead.',
     typicalProblems: [
       'High volume of unstructured emails, documents, or support queries',
@@ -37,7 +37,7 @@ export const servicesData: ServiceItem[] = [
   },
   {
     id: 'automation-integrations',
-    title: 'Automation & Integrations',
+    title: 'Automation and integrations',
     shortDescription: 'Connect systems, eliminate repetitive tasks and create workflows that reduce manual effort.',
     detailedDescription: 'Disconnected tools waste valuable hours and introduce human error. We integrate your software stack—CRM, accounting, communication, and operational tools—so information moves automatically where it needs to without manual copying and pasting.',
     typicalProblems: [
@@ -54,7 +54,7 @@ export const servicesData: ServiceItem[] = [
   },
   {
     id: 'software-engineering',
-    title: 'Software Engineering',
+    title: 'Software engineering',
     shortDescription: 'Build, improve or modernise the technical systems behind a business.',
     detailedDescription: 'Strong businesses need solid technical foundations. We build, refactor, and maintain reliable software architectures that reduce technical debt, improve reliability, and ensure your business technology runs smoothly day after day.',
     typicalProblems: [
@@ -71,7 +71,7 @@ export const servicesData: ServiceItem[] = [
   },
   {
     id: 'technology-consulting',
-    title: 'Technology Consulting',
+    title: 'Technology consulting',
     shortDescription: 'Turn a business problem or idea into a practical technical roadmap before investing heavily in development.',
     detailedDescription: 'Building the wrong thing is the most expensive mistake in technology. We help founders and business leaders evaluate their requirements, audit existing tools, and chart a pragmatic roadmap before committing significant capital.',
     typicalProblems: [

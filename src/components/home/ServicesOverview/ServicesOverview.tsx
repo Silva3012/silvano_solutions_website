@@ -13,11 +13,11 @@ import {
 import './ServicesOverview.css';
 
 const serviceIcons: Record<string, React.ReactNode> = {
-  'application-development': <Layers size={22} />,
-  'ai-solutions': <Cpu size={22} />,
-  'automation-integrations': <Workflow size={22} />,
-  'software-engineering': <Code2 size={22} />,
-  'technology-consulting': <Compass size={22} />,
+  'application-development': <Layers size={18} />,
+  'ai-solutions': <Cpu size={18} />,
+  'automation-integrations': <Workflow size={18} />,
+  'software-engineering': <Code2 size={18} />,
+  'technology-consulting': <Compass size={18} />,
 };
 
 export const ServicesOverview: React.FC = () => {

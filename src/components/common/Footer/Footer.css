@@ -22,7 +22,7 @@
 .footer-logo-link {
   display: inline-block;
   background-color: var(--color-text-on-dark);
-  padding: 0.5rem 0.85rem;
+  padding: 0.5rem 0.75rem;
   border-radius: var(--radius-sm);
   width: fit-content;
 }
@@ -42,14 +42,14 @@
 .footer-meta {
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
+  gap: 0.5rem;
   margin-top: 0.5rem;
 }
 
 .footer-meta-item {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.5rem;
   font-size: var(--text-sm);
   color: var(--color-text-on-dark-subtle);
 }
@@ -61,7 +61,7 @@
 
 .footer-meta-link {
   display: inline-block;
-  padding-block: 0.2rem;
+  padding-block: 0.25rem;
   color: var(--color-text-on-dark-muted);
   transition: color 0.15s ease;
 }
@@ -98,7 +98,7 @@
 /* Inline-block with padding gives each link a tap target of at least 24px. */
 .footer-nav-list a {
   display: inline-block;
-  padding-block: 0.2rem;
+  padding-block: 0.25rem;
   color: var(--color-text-on-dark-subtle);
   font-size: var(--text-sm);
   transition: color 0.15s ease;
@@ -131,19 +131,20 @@
   gap: 0.5rem;
   background-color: rgba(255, 255, 255, 0.1);
   color: var(--color-text-on-dark);
-  padding: 0.65rem 1rem;
+  padding: 0.75rem 1rem;
   border-radius: var(--radius-sm);
   font-size: var(--text-sm);
   font-weight: 500;
   border: 1px solid var(--border-on-dark);
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  transition-property: background-color, border-color;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-out);
   width: fit-content;
 }
 
 .footer-cta-btn:hover {
   background-color: rgba(255, 255, 255, 0.18);
   border-color: rgba(255, 255, 255, 0.3);
-  transform: translateX(2px);
 }
 
 .footer-bottom {

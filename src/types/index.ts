@@ -32,10 +32,15 @@ export interface ProjectItem {
   outcomes: string[];
   /** Live destination (opens in a new tab). Only link to something real and public. */
   link?: { href: string; label: string };
-  /** Real screenshot of the project; never a mock-up or stock image. */
-  image?: { src: string; alt: string; width: number; height: number };
+  /**
+   * Real screenshot of the project; never a mock-up or stock image.
+   * srcSet: smaller copies ("<path> <width>w, ...") so phones don't download the full size.
+   */
+  image?: { src: string; srcSet?: string; alt: string; width: number; height: number };
   /** Shown as a wide card spanning the grid, with the image beside the text. */
   featured?: boolean;
+  /** Short descriptor after the title in the homepage hero caption, e.g. "our online store platform". */
+  heroCaption?: string;
 }
 
 export interface ContactFormData {

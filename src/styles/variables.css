@@ -14,7 +14,7 @@
   --color-accent: #1f5aa6;          /* 6.8:1 on white; white text on it 6.8:1 */
   --color-accent-hover: #184a8a;    /* white text on it 8.8:1 */
   --color-accent-subtle: #e8f0fa;   /* soft background; accent text on it 6.0:1 */
-  --color-accent-on-dark: #8bbaf2;  /* on navy 6.8:1, on the CTA gradient 4.8:1 */
+  --color-accent-on-dark: #8bbaf2;  /* on the navy surfaces (languages band, final CTA, footer) 6.8:1 */
 
   /* Semantic states */
   --color-success: #15803d;
@@ -88,6 +88,11 @@
   --space-7: 3rem;
   --space-8: 4rem;
   --space-9: 6rem;
+
+  /* Motion: one curve, two durations (feedback, entering). */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
 
   /* Layout */
   --max-width: 1200px;

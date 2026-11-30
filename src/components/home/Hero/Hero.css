@@ -1,101 +1,131 @@
+/* Asymmetric split: the claim on the left, real work on the right.
+   DOM order (text, actions, visual) is the mobile reading order. */
 .hero-section {
-  padding: 6.5rem 0 5.5rem;
-  background: linear-gradient(180deg, var(--color-bg-card) 0%, var(--color-bg-main) 100%);
+  padding: 5rem 0 5.5rem;
+  background-color: var(--color-bg-card);
   border-bottom: 1px solid var(--border-subtle);
 }
 
 .hero-container {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  column-gap: var(--space-8);
   align-items: center;
-  text-align: center;
 }
 
 .hero-content {
-  max-width: 860px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
 }
 
 .hero-headline {
   font-size: var(--text-5xl);
-  font-weight: 600;
   letter-spacing: -0.02em;
-  line-height: 1.15;
+  line-height: 1.12;
   color: var(--color-text-heading);
-  margin-bottom: 1.5rem;
+  margin-bottom: var(--space-5);
 }
 
 .hero-copy {
-  font-size: var(--text-xl);
+  font-size: var(--text-lg);
   line-height: 1.6;
   color: var(--color-text-body);
-  max-width: 740px;
-  margin-bottom: 2.5rem;
+  max-width: 48ch;
+  margin-bottom: var(--space-6);
 }
 
 .hero-actions {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  margin-bottom: 3.5rem;
+  gap: var(--space-3);
   flex-wrap: wrap;
+  margin-bottom: var(--space-7);
 }
 
-.hero-primary-btn {
-  box-shadow: 0 4px 12px color-mix(in srgb, var(--color-accent) 22%, transparent); /* follows the accent */
-}
-
-/* Credibility line: facts separated by middle dots on wide screens,
-   one fact per line on phones (so no dot is ever left dangling). */
+/* Credibility line: facts spaced apart (no separators, so a wrapped line
+   never starts with a dangling dot); one fact per line on phones. */
 .hero-credentials {
   list-style: none;
   display: flex;
   align-items: center;
-  justify-content: center;
   flex-wrap: wrap;
+  column-gap: var(--space-5);
   row-gap: var(--space-2);
   width: 100%;
-  padding-top: var(--space-6);
+  padding-top: var(--space-5);
   border-top: 1px solid var(--border-subtle);
-  font-size: var(--text-base);
-  font-weight: 500;
-  color: var(--color-text-body);
-}
-
-.hero-credentials li + li::before {
-  content: '·';
-  margin-inline: var(--space-3);
+  font-size: var(--text-sm);
   color: var(--color-text-muted);
 }
 
-@media (max-width: 768px) {
+/* The page's bright element: the live store, framed like a window. */
+.hero-visual {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.hero-visual-frame {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-bg-subtle);
+  box-shadow: 0 24px 48px -24px rgba(15, 23, 42, 0.25), 0 2px 4px rgba(15, 23, 42, 0.04);
+  transition-property: border-color;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-out);
+}
+
+a.hero-visual-frame:hover {
+  border-color: var(--color-brand-light);
+}
+
+.hero-visual-frame img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.hero-visual-caption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 960px) {
   .hero-section {
-    padding: 4rem 0 3.5rem;
+    padding: 3.5rem 0 4rem;
   }
-  .hero-copy {
-    font-size: var(--text-lg);
-    margin-bottom: 2rem;
-  }
-  .hero-actions {
-    flex-direction: column;
-    width: 100%;
-    gap: 0.75rem;
-  }
-  .hero-actions .btn {
-    width: 100%;
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    row-gap: var(--space-7);
   }
 }
 
 @media (max-width: 640px) {
-  .hero-credentials {
-    flex-direction: column;
-    row-gap: var(--space-1);
+  .hero-copy {
+    font-size: var(--text-base);
   }
 
-  .hero-credentials li + li::before {
-    content: none;
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .hero-credentials {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: var(--space-1);
   }
 }

@@ -1,15 +1,14 @@
 import React from 'react';
 import { SectionHeader } from '../../common/SectionHeader/SectionHeader';
-import { Card } from '../../common/Card/Card';
 import { audienceData } from '../../../data/audienceData';
 import { User, Building2, TrendingUp, Landmark } from 'lucide-react';
 import './WhoWeHelp.css';
 
 const audienceIcons: Record<string, React.ReactNode> = {
-  'solopreneurs': <User size={22} />,
-  'smbs': <Building2 size={22} />,
-  'growing-orgs': <TrendingUp size={22} />,
-  'public-sector': <Landmark size={22} />,
+  'solopreneurs': <User size={18} />,
+  'smbs': <Building2 size={18} />,
+  'growing-orgs': <TrendingUp size={18} />,
+  'public-sector': <Landmark size={18} />,
 };
 
 export const WhoWeHelp: React.FC = () => {
@@ -22,9 +21,11 @@ export const WhoWeHelp: React.FC = () => {
           align="left"
         />
 
-        <div className="audience-grid">
+        {/* A row of columns under one rule, not four boxed cards: smallest to largest.
+            role="list" keeps list semantics in Safari, which drops them with list-style: none. */}
+        <ul className="audience-grid" role="list">
           {audienceData.map((item) => (
-            <Card key={item.id} padding="md" className="audience-card">
+            <li key={item.id} className="audience-item">
               <div className="audience-card-head">
                 <span className="audience-icon" aria-hidden="true">
                   {audienceIcons[item.id]}
@@ -32,9 +33,9 @@ export const WhoWeHelp: React.FC = () => {
                 <h3 className="audience-title">{item.title}</h3>
               </div>
               <p className="audience-desc">{item.description}</p>
-            </Card>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

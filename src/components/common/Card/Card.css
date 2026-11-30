@@ -2,7 +2,9 @@
   background-color: var(--color-bg-card);
   border-radius: var(--radius-md);
   position: relative;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  transition-property: border-color, box-shadow;
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-out);
 }
 
 .card-bordered {
@@ -28,7 +30,6 @@
 .card-hoverable:hover {
   border-color: var(--border-default);
   box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
 }
 
 /* Large cards give back space on phones so content (and buttons) fit. */

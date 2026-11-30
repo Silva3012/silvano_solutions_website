@@ -24,11 +24,18 @@ export const projectsData: ProjectItem[] = [
     link: { href: SILVANO_COMMERCE_DEMO_URL, label: 'Open the demo store' },
     image: {
       src: '/work/silvano-commerce-demo-store.webp',
+      srcSet: [
+        '/work/silvano-commerce-demo-store-640.webp 640w',
+        '/work/silvano-commerce-demo-store-960.webp 960w',
+        '/work/silvano-commerce-demo-store-1280.webp 1280w',
+        '/work/silvano-commerce-demo-store.webp 1920w',
+      ].join(', '),
       alt: 'The Marula Lane demo store on Silvano Commerce: a storefront with an AI search box suggesting “a linen dress in a medium under R1000”.',
       width: 1920,
       height: 1200,
     },
     featured: true,
+    heroCaption: 'our online store platform for small businesses',
   },
   {
     id: 'south-african-language-nlp',
@@ -66,3 +73,13 @@ export const projectsData: ProjectItem[] = [
     ],
   },
 ];
+
+/**
+ * The one project whose screenshot leads the homepage hero, chosen by id.
+ * The Selected work section hides this project's screenshot (and only this
+ * one) so the same image isn't shown twice. Undefined if it has no image,
+ * in which case the hero shows no visual and Selected work keeps the screenshot.
+ */
+export const heroProject: ProjectItem | undefined = projectsData.find(
+  (p) => p.id === 'silvano-commerce' && p.image,
+);

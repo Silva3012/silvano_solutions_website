@@ -49,7 +49,7 @@
 
 .languages-fact dd {
   font-size: var(--text-base);
-  font-weight: 600;
+  font-weight: 500;
   color: var(--color-text-on-dark);
   text-align: right;
 }
