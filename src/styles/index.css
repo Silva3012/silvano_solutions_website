@@ -43,6 +43,11 @@ a {
   transition: color 0.15s ease;
 }
 
+/* Browsers default to 700, which isn't loaded; match the heaviest weight that is. */
+strong, b {
+  font-weight: 600;
+}
+
 button, input, textarea, select {
   font: inherit;
 }

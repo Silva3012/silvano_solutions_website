@@ -14,10 +14,10 @@ interface ProjectCardProps {
 }
 
 const categoryIcons: Record<string, React.ReactNode> = {
-  'E-commerce Platform': <ShoppingBag size={18} />,
-  'Business Application': <Layers size={18} />,
+  'E-commerce platform': <ShoppingBag size={18} />,
+  'Business application': <Layers size={18} />,
   'AI / NLP': <Cpu size={18} />,
-  'Business Automation': <Workflow size={18} />,
+  'Business automation': <Workflow size={18} />,
 };
 
 const honestNotes: Record<ProjectItem['badgeType'], string> = {

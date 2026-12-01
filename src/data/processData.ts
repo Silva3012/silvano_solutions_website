@@ -13,7 +13,7 @@ export const processData: ProcessStage[] = [
   },
   {
     step: '03',
-    title: 'Launch & improve',
+    title: 'Launch and improve',
     description: 'We deploy the system, make sure your team can use it, and improve it over time based on what we learn.',
   },
 ];

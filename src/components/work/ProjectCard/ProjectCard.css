@@ -24,6 +24,14 @@
   overflow: hidden;
   background-color: var(--color-bg-subtle);
   border-bottom: 1px solid var(--border-subtle);
+  transition-property: border-color;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-out);
+}
+
+/* Same hover as the hero screenshot: the edge darkens, nothing moves. */
+a.project-media:hover {
+  border-bottom-color: var(--color-brand-light);
 }
 
 .project-media img {
@@ -59,6 +67,13 @@
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-md);
+    transition-property: border-color;
+    transition-duration: var(--duration-fast);
+    transition-timing-function: var(--ease-out);
+  }
+
+  .project-card-featured a.project-media:hover img {
+    border-color: var(--color-brand-light);
   }
 
   .project-card-featured.project-card-has-media .project-body {

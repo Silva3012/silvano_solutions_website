@@ -9,6 +9,10 @@ interface ServiceDetailCardProps {
   service: ServiceItem;
 }
 
+/** Lower-cases a title's first letter for use mid-sentence, leaving acronyms such as "AI" alone. */
+const midSentence = (title: string) =>
+  /^[A-Z][a-z]/.test(title) ? title[0].toLowerCase() + title.slice(1) : title;
+
 export const ServiceDetailCard: React.FC<ServiceDetailCardProps> = ({ service }) => {
   return (
     // The id makes each service linkable, e.g. /services#ai-solutions (used by the footer).
@@ -26,7 +30,7 @@ export const ServiceDetailCard: React.FC<ServiceDetailCardProps> = ({ service })
         <div className="detail-col">
           <h3 className="detail-col-heading">
             <AlertCircle size={16} className="col-icon col-icon-problem" aria-hidden="true" />
-            <span>Typical Business Problems Addressed</span>
+            <span>Typical business problems addressed</span>
           </h3>
           <ul className="detail-list">
             {service.typicalProblems.map((problem, i) => (
@@ -41,7 +45,7 @@ export const ServiceDetailCard: React.FC<ServiceDetailCardProps> = ({ service })
         <div className="detail-col">
           <h3 className="detail-col-heading">
             <CheckCircle2 size={16} className="col-icon col-icon-deliverable" aria-hidden="true" />
-            <span>What We Can Deliver</span>
+            <span>What we can deliver</span>
           </h3>
           <ul className="detail-list">
             {service.whatWeDeliver.map((deliverable, i) => (
@@ -56,7 +60,7 @@ export const ServiceDetailCard: React.FC<ServiceDetailCardProps> = ({ service })
 
       <div className="service-detail-cta">
         <Button to={`/contact?service=${service.id}`} variant="primary" size="md">
-          <span>Discuss {service.title}</span>
+          <span>Discuss {midSentence(service.title)}</span>
           <ArrowRight size={16} />
         </Button>
       </div>

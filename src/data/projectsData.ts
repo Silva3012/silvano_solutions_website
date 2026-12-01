@@ -7,7 +7,7 @@ const SILVANO_COMMERCE_DEMO_URL =
 export const projectsData: ProjectItem[] = [
   {
     id: 'silvano-commerce',
-    category: 'E-commerce Platform',
+    category: 'E-commerce platform',
     title: 'Silvano Commerce',
     badge: 'Public beta',
     badgeType: 'beta',
@@ -58,7 +58,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'business-operations-automation',
-    category: 'Business Automation',
+    category: 'Business automation',
     title: 'Business Operations Automation',
     badge: 'Demonstration',
     badgeType: 'demo',
