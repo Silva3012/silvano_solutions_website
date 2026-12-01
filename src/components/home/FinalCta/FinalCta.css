@@ -4,7 +4,7 @@
 }
 
 .final-cta-card {
-  background: linear-gradient(135deg, var(--color-brand-dark) 0%, var(--color-brand-primary) 100%);
+  background-color: var(--color-brand-dark); /* flat navy, the same surface as the languages band */
   border-radius: var(--radius-lg);
   padding: 3.5rem;
   color: var(--color-text-on-dark);
@@ -12,7 +12,6 @@
   grid-template-columns: 1.8fr 1fr;
   gap: 3rem;
   align-items: center;
-  box-shadow: var(--shadow-lg);
 }
 
 .final-cta-title {

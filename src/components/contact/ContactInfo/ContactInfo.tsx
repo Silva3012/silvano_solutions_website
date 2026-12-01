@@ -60,7 +60,7 @@ export const ContactInfo: React.FC = () => {
               <Clock size={18} />
             </div>
             <div>
-              <span className="channel-label">Response Time</span>
+              <span className="channel-label">Response time</span>
               <span className="channel-value-static">
                 Typically within 24 business hours
               </span>

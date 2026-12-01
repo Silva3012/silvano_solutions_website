@@ -43,6 +43,11 @@ a {
   transition: color 0.15s ease;
 }
 
+/* Browsers default to 700, which isn't loaded; match the heaviest weight that is. */
+strong, b {
+  font-weight: 600;
+}
+
 button, input, textarea, select {
   font: inherit;
 }
@@ -76,7 +81,7 @@ button {
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
   color: var(--color-text-heading);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.25;
   text-wrap: balance; /* even line lengths in multi-line headings */
 }
@@ -155,7 +160,7 @@ main:focus {
   scroll-margin-top: 88px;
 }
 
-/* Respect a system "reduce motion" setting: no smooth scroll, no hover lifts. */
+/* Respect a system "reduce motion" setting: no smooth scroll, no press scale. */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -167,9 +172,7 @@ main:focus {
     transition-duration: 0.01ms !important;
   }
 
-  .btn:hover,
-  .card-hoverable:hover,
-  .footer-cta-btn:hover {
+  .btn:active {
     transform: none !important;
   }
 }

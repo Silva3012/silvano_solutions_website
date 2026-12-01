@@ -8,7 +8,7 @@ export const HowWeWork: React.FC = () => {
     <section className="section how-we-work-section" id="process">
       <div className="container">
         <SectionHeader
-          title="From business problem to working solution."
+          title="From business problem to working solution"
           description="A straightforward, disciplined approach focused on understanding what you actually need before writing code."
           align="left"
         />

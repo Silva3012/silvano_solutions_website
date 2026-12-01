@@ -230,11 +230,11 @@ export const ContactForm: React.FC<ContactFormProps> = ({ onSuccess }) => {
           disabled={isSubmitting}
         >
           <option value="">Choose one (optional)</option>
-          <option value="application-development">Application Development</option>
-          <option value="ai-solutions">AI Solutions</option>
-          <option value="automation-integrations">Automation & Integrations</option>
-          <option value="software-engineering">Software Engineering</option>
-          <option value="technology-consulting">Technology Consulting</option>
+          <option value="application-development">Application development</option>
+          <option value="ai-solutions">AI solutions</option>
+          <option value="automation-integrations">Automation and integrations</option>
+          <option value="software-engineering">Software engineering</option>
+          <option value="technology-consulting">Technology consulting</option>
           <option value="other">General discussion / Not sure yet</option>
         </select>
       </div>

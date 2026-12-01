@@ -16,7 +16,7 @@ export const ServicesPage: React.FC = () => {
         <div className="container">
           <SectionHeader
             as="h1"
-            title="Practical capabilities engineered for business problems."
+            title="Practical capabilities engineered for business problems"
             description="We partner with businesses to build custom software, implement pragmatic AI, integrate systems, and establish technical direction that supports growth."
             align="center"
           />

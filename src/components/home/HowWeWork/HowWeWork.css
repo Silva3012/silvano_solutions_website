@@ -18,7 +18,7 @@
 .process-number {
   display: block;
   font-size: var(--text-base);
-  font-weight: 700;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--color-accent);
   margin-bottom: var(--space-3);
@@ -26,7 +26,7 @@
 
 .process-title {
   font-size: var(--text-xl);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--color-text-heading);
   margin-bottom: var(--space-2);
 }

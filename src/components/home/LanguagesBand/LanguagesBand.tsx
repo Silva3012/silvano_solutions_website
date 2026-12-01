@@ -14,7 +14,7 @@ export const LanguagesBand: React.FC = () => {
       <div className="container languages-layout">
         <div className="languages-copy">
           <h2 id="languages-title" className="languages-title">
-            AI that understands South African languages.
+            AI that understands South African languages
           </h2>
           <p className="languages-body">
             Most AI tools are built for English. We're developing language technology for South

@@ -17,7 +17,7 @@ export const WorkPage: React.FC = () => {
         <div className="container">
           <SectionHeader
             as="h1"
-            title="Selected work and functional proofs of concept."
+            title="Selected work and functional proofs of concept"
             description="We build working prototypes, internal demonstrations, and language systems to validate technical architectures before full rollout."
             align="center"
           />
@@ -25,7 +25,7 @@ export const WorkPage: React.FC = () => {
           <div className="work-integrity-notice">
             <Info size={20} className="notice-icon" />
             <div className="notice-content">
-              <strong>Transparent Portfolio Policy</strong>
+              <strong>Transparent portfolio policy</strong>
               <p>
                 Silvano Solutions is an establishing technology firm. We explicitly distinguish
                 between commercial projects, proofs of concept (working prototypes), and technical

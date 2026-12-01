@@ -9,13 +9,15 @@ interface ProjectCardProps {
   project: ProjectItem;
   /** Homepage teaser: badge, title and one-line summary only. */
   compact?: boolean;
+  /** Set false where the screenshot is already shown nearby (the homepage hero). */
+  showMedia?: boolean;
 }
 
 const categoryIcons: Record<string, React.ReactNode> = {
-  'E-commerce Platform': <ShoppingBag size={18} />,
-  'Business Application': <Layers size={18} />,
+  'E-commerce platform': <ShoppingBag size={18} />,
+  'Business application': <Layers size={18} />,
   'AI / NLP': <Cpu size={18} />,
-  'Business Automation': <Workflow size={18} />,
+  'Business automation': <Workflow size={18} />,
 };
 
 const honestNotes: Record<ProjectItem['badgeType'], string> = {
@@ -32,6 +34,9 @@ const ProjectMedia: React.FC<{ project: ProjectItem }> = ({ project }) => {
   const img = (
     <img
       src={image.src}
+      srcSet={image.srcSet}
+      // Featured card at ≥900px: the screenshot column is about 620px; otherwise the card's full width.
+      sizes={image.srcSet ? '(min-width: 900px) 620px, calc(100vw - 48px)' : undefined}
       alt={image.alt}
       width={image.width}
       height={image.height}
@@ -40,14 +45,10 @@ const ProjectMedia: React.FC<{ project: ProjectItem }> = ({ project }) => {
     />
   );
   return link ? (
-    <a
-      className="project-media"
-      href={link.href}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`${link.label}: ${project.title} (opens in a new tab)`}
-    >
+    // No aria-label: the image's alt text names the link, so screen readers hear what it shows.
+    <a className="project-media" href={link.href} target="_blank" rel="noopener noreferrer">
       {img}
+      <span className="sr-only"> ({link.label}, opens in a new tab)</span>
     </a>
   ) : (
     <div className="project-media">{img}</div>
@@ -64,12 +65,17 @@ const ProjectLink: React.FC<{ project: ProjectItem }> = ({ project }) =>
     </a>
   ) : null;
 
-export const ProjectCard: React.FC<ProjectCardProps> = ({ project, compact = false }) => {
+export const ProjectCard: React.FC<ProjectCardProps> = ({
+  project,
+  compact = false,
+  showMedia = true,
+}) => {
+  const hasMedia = showMedia && Boolean(project.image);
   const classes = [
     'project-card',
     compact ? 'project-card-compact' : '',
     project.featured ? 'project-card-featured' : '',
-    project.image ? 'project-card-has-media' : '',
+    hasMedia ? 'project-card-has-media' : '',
   ]
     .filter(Boolean)
     .join(' ');
@@ -77,7 +83,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, compact = fal
   if (compact) {
     return (
       <Card padding="none" className={classes}>
-        <ProjectMedia project={project} />
+        {hasMedia && <ProjectMedia project={project} />}
         <div className="project-body">
           <div className="project-card-top">
             <Badge variant={project.badgeType} size="md">
@@ -94,7 +100,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, compact = fal
 
   return (
     <Card padding="none" className={classes}>
-      <ProjectMedia project={project} />
+      {hasMedia && <ProjectMedia project={project} />}
       <div className="project-body">
         <div className="project-card-top">
           <div className="project-category-meta">

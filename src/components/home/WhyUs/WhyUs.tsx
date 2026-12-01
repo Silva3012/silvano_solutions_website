@@ -6,26 +6,26 @@ import './WhyUs.css';
 
 const strengths = [
   {
-    icon: <Network size={20} />,
-    title: 'Infrastructure & IT Depth',
+    icon: <Network size={18} />,
+    title: 'Infrastructure and IT depth',
     description:
       'Ground-level experience in systems, networks, and IT support means solutions are built with operational realities in mind.',
   },
   {
-    icon: <Code size={20} />,
-    title: 'Software Engineering',
+    icon: <Code size={18} />,
+    title: 'Software engineering',
     description:
-      'Modern full-stack codebases, clean APIs, and maintainable architectures that do not create future technical debt.',
+      'Modern full-stack codebases, clean APIs and maintainable architectures, built to be extended.',
   },
   {
-    icon: <Users size={20} />,
-    title: 'Sales & Customer Empathy',
+    icon: <Users size={18} />,
+    title: 'Sales and customer empathy',
     description:
       'Experience in client service and sales ensures we build tools that employees and customers actually want to use.',
   },
   {
-    icon: <Lightbulb size={20} />,
-    title: 'Practical AI Adoption',
+    icon: <Lightbulb size={18} />,
+    title: 'Practical AI adoption',
     description:
       'Applying AI where it provides tangible leverage and automation, rather than adding buzzwords to a sales pitch.',
   },

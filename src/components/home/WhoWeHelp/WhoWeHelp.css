@@ -2,52 +2,58 @@
   background-color: var(--color-bg-main);
 }
 
-/* Section-owned grid (not the global .grid-3): four equivalent audiences sit
-   as a 2x2 on desktop and tablet with equal-height rows, one column on phones. */
+/* Four audiences in reading order, smallest to largest, as columns under
+   one hairline. Two columns on tablets, one on phones. */
 .audience-grid {
+  list-style: none;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  grid-auto-rows: 1fr;
-  gap: var(--space-6);
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: var(--space-6);
 }
 
-.audience-card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
+.audience-item {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border-default);
 }
 
-/* Icon sits beside the title, in flow, rather than in its own tile above it. */
+/* Icon stacked above the title. A fixed-height row (one title line) keeps
+   every column's title starting on the same line, whatever the icon's height. */
 .audience-card-head {
   display: flex;
-  align-items: flex-start;
+  flex-direction: column;
   gap: var(--space-3);
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
 }
 
 .audience-icon {
   display: flex;
-  flex-shrink: 0;
-  padding-top: 0.15rem;
+  align-items: center;
+  height: calc(var(--text-lg) * 1.333);
   color: var(--color-brand-primary);
 }
 
 .audience-title {
-  font-size: var(--text-xl);
-  font-weight: 700;
-  line-height: 1.3;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: 1.333;
   color: var(--color-text-heading);
 }
 
 .audience-desc {
   font-size: var(--text-base);
-  line-height: 1.65;
+  line-height: 1.6;
   color: var(--color-text-body);
+}
+
+@media (max-width: 1024px) {
+  .audience-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: var(--space-6);
+  }
 }
 
 @media (max-width: 640px) {
   .audience-grid {
     grid-template-columns: 1fr;
-    grid-auto-rows: auto;
   }
 }

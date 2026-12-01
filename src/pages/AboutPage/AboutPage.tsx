@@ -37,7 +37,7 @@ export const AboutPage: React.FC = () => {
           <div className="narrative-grid">
             <div className="narrative-text">
               <h2 className="narrative-heading">
-                Practical systems for businesses that value outcomes over hype.
+                Practical systems for businesses that value outcomes over hype
               </h2>
               <p className="narrative-p">
                 Silvano Solutions was founded by <strong><PrincipalLink /></strong> to bridge the gap
@@ -61,7 +61,7 @@ export const AboutPage: React.FC = () => {
                 Technology should solve a business problem — not create another one.
               </blockquote>
               <div className="quote-attribution">
-                <span className="quote-name">Silvano Solutions Philosophy</span>
+                <span className="quote-name">Silvano Solutions philosophy</span>
                 <span className="quote-location">Cape Town, South Africa</span>
               </div>
             </Card>
@@ -74,7 +74,7 @@ export const AboutPage: React.FC = () => {
         <div className="container">
           <div className="experience-intro">
             <h2 className="experience-title">
-              Built on multi-disciplinary operational experience.
+              Built on multi-disciplinary operational experience
             </h2>
             <p className="experience-copy">
               Our engineering decisions are not formed in an academic bubble. They are shaped by
@@ -85,19 +85,19 @@ export const AboutPage: React.FC = () => {
           <div className="grid-3 experience-pillars">
             <PhilosophyCard
               icon={<Network size={20} />}
-              title="IT Support & Infrastructure"
+              title="IT support and infrastructure"
               description="Deep background in physical networking, server configuration, hardware reliability, and frontline troubleshooting. We understand how systems behave when real users touch them."
             />
 
             <PhilosophyCard
               icon={<Layers size={20} />}
-              title="Software Development"
+              title="Software development"
               description="End-to-end full-stack development using modern web technologies, modular architectures, clean APIs, and databases engineered for data integrity and speed."
             />
 
             <PhilosophyCard
               icon={<Users size={20} />}
-              title="Sales & Customer Service"
+              title="Sales and customer service"
               description="Commercial and frontline client interaction experience. We know that if a system is confusing or frustrating for staff or customers, it has failed regardless of code quality."
             />
           </div>
@@ -112,7 +112,7 @@ export const AboutPage: React.FC = () => {
               <Sparkles size={28} />
             </div>
             <div className="ai-content">
-              <h2 className="ai-title">An AI-First Approach Grounded in Utility</h2>
+              <h2 className="ai-title">An AI-first approach grounded in utility</h2>
               <p className="ai-desc">
                 We do not view artificial intelligence as a marketing gimmick. We view it as an
                 operational multiplier.
@@ -132,13 +132,13 @@ export const AboutPage: React.FC = () => {
       <section className="section section-alt about-principles-section">
         <div className="container">
           <SectionHeader
-            title="Our Guiding Principles"
+            title="Our guiding principles"
             description="The rules that govern every project we accept and every line of code we write."
           />
 
           <div className="grid-3 principles-grid">
             <Card padding="md" className="principle-card">
-              <h3 className="principle-title">Clarity Before Code</h3>
+              <h3 className="principle-title">Clarity before code</h3>
               <p className="principle-desc">
                 We diagnose before we prescribe. We will never start building until we have verified
                 the actual operational problem that needs to be solved.
@@ -146,7 +146,7 @@ export const AboutPage: React.FC = () => {
             </Card>
 
             <Card padding="md" className="principle-card">
-              <h3 className="principle-title">Right-Sized Systems</h3>
+              <h3 className="principle-title">Right-sized systems</h3>
               <p className="principle-desc">
                 We build what is necessary for your current stage and next milestone. We avoid bloated
                 frameworks, complex abstractions, and unnecessary recurring fees.
@@ -154,7 +154,7 @@ export const AboutPage: React.FC = () => {
             </Card>
 
             <Card padding="md" className="principle-card">
-              <h3 className="principle-title">Long-Term Maintainability</h3>
+              <h3 className="principle-title">Long-term maintainability</h3>
               <p className="principle-desc">
                 We deliver clean codebases, standard conventions, and transparent documentation so your
                 business is never locked into a proprietary black box.

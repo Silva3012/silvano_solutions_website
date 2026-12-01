@@ -31,16 +31,19 @@
   border-bottom: 1px solid var(--border-default);
 }
 
+/* Icon box is the height of the title's first line (font size x line height),
+   so it stays centred on it at any browser font size. */
 .services-item-icon {
   display: flex;
-  padding-top: 0.2rem;
+  align-items: center;
+  height: calc(var(--text-xl) * 1.4);
   color: var(--color-brand-primary);
 }
 
 .service-card-title {
   font-size: var(--text-xl);
-  font-weight: 700;
-  line-height: 1.3;
+  font-weight: 600;
+  line-height: 1.4;
   color: var(--color-text-heading);
   margin-bottom: var(--space-2);
 }

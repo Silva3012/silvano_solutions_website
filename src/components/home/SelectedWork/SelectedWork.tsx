@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { SectionHeader } from '../../common/SectionHeader/SectionHeader';
 import { ProjectCard } from '../../work/ProjectCard/ProjectCard';
 import { Button } from '../../common/Button/Button';
-import { projectsData } from '../../../data/projectsData';
+import { projectsData, heroProject } from '../../../data/projectsData';
 import { ArrowRight } from 'lucide-react';
 import './SelectedWork.css';
 
@@ -26,7 +26,13 @@ export const SelectedWork: React.FC = () => {
 
         <div className="selected-work-grid">
           {projectsData.map((project) => (
-            <ProjectCard key={project.id} project={project} compact />
+            // The hero project's screenshot already leads the page, so only that one is hidden here.
+            <ProjectCard
+              key={project.id}
+              project={project}
+              compact
+              showMedia={project.id !== heroProject?.id}
+            />
           ))}
         </div>
 
